@@ -1,0 +1,16 @@
+Nome,Idade,Sexo
+João da Silva,30,M
+Maria Oliveira,25,F
+Pedro Santos,35,M
+Ana Costa,28,F
+Carlos Lima,40,M
+Maria Lima,40,F
+Irene Lima,40,F
+
+Resumo
+Total de clientes,7
+Media geral de idade,34.00
+Quantidade Masculino,3
+Quantidade Feminino,4
+Media idade Masculino,35.00
+Media idade Feminino,33.25
